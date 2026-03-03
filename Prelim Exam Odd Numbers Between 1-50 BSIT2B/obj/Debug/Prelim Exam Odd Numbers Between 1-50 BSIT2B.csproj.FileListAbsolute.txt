@@ -1,0 +1,7 @@
+C:\Users\1\source\repos\Prelim Exam Odd Numbers Between 1-50 BSIT2B\Prelim Exam Odd Numbers Between 1-50 BSIT2B\bin\Debug\Prelim Exam Odd Numbers Between 1-50 BSIT2B.exe.config
+C:\Users\1\source\repos\Prelim Exam Odd Numbers Between 1-50 BSIT2B\Prelim Exam Odd Numbers Between 1-50 BSIT2B\bin\Debug\Prelim Exam Odd Numbers Between 1-50 BSIT2B.exe
+C:\Users\1\source\repos\Prelim Exam Odd Numbers Between 1-50 BSIT2B\Prelim Exam Odd Numbers Between 1-50 BSIT2B\bin\Debug\Prelim Exam Odd Numbers Between 1-50 BSIT2B.pdb
+C:\Users\1\source\repos\Prelim Exam Odd Numbers Between 1-50 BSIT2B\Prelim Exam Odd Numbers Between 1-50 BSIT2B\obj\Debug\Prelim Exam Odd Numbers Between 1-50 BSIT2B.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\Prelim Exam Odd Numbers Between 1-50 BSIT2B\Prelim Exam Odd Numbers Between 1-50 BSIT2B\obj\Debug\Prelim Exam Odd Numbers Between 1-50 BSIT2B.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\Prelim Exam Odd Numbers Between 1-50 BSIT2B\Prelim Exam Odd Numbers Between 1-50 BSIT2B\obj\Debug\Prelim Exam Odd Numbers Between 1-50 BSIT2B.exe
+C:\Users\1\source\repos\Prelim Exam Odd Numbers Between 1-50 BSIT2B\Prelim Exam Odd Numbers Between 1-50 BSIT2B\obj\Debug\Prelim Exam Odd Numbers Between 1-50 BSIT2B.pdb
